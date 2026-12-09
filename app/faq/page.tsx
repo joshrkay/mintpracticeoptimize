@@ -5,9 +5,9 @@ import { CallToAction, Container, PageHero } from "@/components/ui";
 import { faqs } from "@/lib/faqs";
 
 export const metadata: Metadata = {
-  title: "Practice Optimization FAQ",
+  title: "Mint FAQ: AI Agents for Medical Practices",
   description:
-    "Direct answers about Mint: what a practice optimization partner is, what discovery costs, and how Mint differs from consultants, agencies and MSOs.",
+    "Direct answers about Mint: what a Desk is, who stays in charge, what Spend Check and Playbook are, and how Mint differs from AI software, consultants and MSOs.",
   alternates: { canonical: "/faq" },
 };
 
@@ -27,7 +27,7 @@ export default function Faq() {
       <PageHero
         eyebrow="FAQ"
         title="Questions practices ask us."
-        lede="Short, direct answers about what Mint is, what it costs to start and how we differ from the alternatives."
+        lede="Short, direct answers about what Mint runs for your practice, who stays in charge and how we differ from the alternatives."
       />
       <Container className="max-w-3xl py-16 sm:py-20">
         <div className="divide-y divide-line border-y border-line">

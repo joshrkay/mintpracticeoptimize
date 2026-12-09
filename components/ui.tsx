@@ -1,7 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { DepthHero } from "./DepthHero";
-import { FallingLeaves } from "./mint";
 
 export function Container({
   children,
@@ -54,6 +53,7 @@ export function ButtonLink({
   );
 }
 
+/** The top of an inner page: one leaf, a plain headline and a line of context, on white. */
 export function PageHero({
   eyebrow,
   title,
@@ -64,46 +64,49 @@ export function PageHero({
   lede: string;
 }) {
   return (
-    <DepthHero>
-      <Container className="pt-20 pb-44 sm:pt-28 sm:pb-56 lg:py-28">
-        <div className="max-w-2xl">
-          <div className="animate-rise">
-            <Eyebrow>{eyebrow}</Eyebrow>
-          </div>
-          <h1
-            style={{ animationDelay: "120ms" }}
-            className="mt-4 animate-rise font-display text-5xl leading-[1.02] tracking-tight text-balance sm:text-6xl"
-          >
-            {title}
-          </h1>
-          <p
-            style={{ animationDelay: "260ms" }}
-            className="mt-6 animate-rise text-lg leading-relaxed text-white/80 sm:text-xl"
-          >
-            {lede}
-          </p>
-        </div>
+    <header className="bg-white pt-12 pb-10 text-center sm:pt-16 sm:pb-14">
+      <Container>
+        <Image
+          src="/option-b/leaf-reconnect.webp"
+          alt=""
+          width={529}
+          height={700}
+          priority
+          className="mx-auto mb-4 h-auto w-[64px] drop-shadow-[0_10px_14px_rgba(15,42,31,0.2)]"
+        />
+        <Eyebrow>{eyebrow}</Eyebrow>
+        <h1 className="mx-auto mt-3 max-w-4xl font-display text-[clamp(2.25rem,5vw,3.75rem)] leading-[1.05] tracking-tight text-balance">
+          {title}
+        </h1>
+        <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">{lede}</p>
       </Container>
-    </DepthHero>
+    </header>
   );
 }
 
 export function CallToAction() {
   return (
-    <section className="relative overflow-hidden bg-lime text-forest">
-      <FallingLeaves />
-      <Container className="relative flex min-h-[72svh] flex-col items-center justify-center py-16 text-center">
-        <h2 className="mx-auto max-w-4xl font-display text-4xl leading-[1.02] tracking-tight text-balance sm:text-6xl">
-          See what your practice could <span className="italic">grow</span>{" "}
-          into.
-        </h2>
-        <p className="mx-auto mt-6 max-w-xl text-xl text-forest/75">
-          Start with a conversation. If it is a fit, discovery comes next.
-        </p>
-        <div className="mt-8">
-          <ButtonLink href="/contact" variant="dark">
-            Start a conversation
-          </ButtonLink>
+    <section className="bg-white pt-[clamp(3.5rem,7vw,6rem)] pb-6">
+      <Container>
+        <div className="grid items-center gap-10 pt-10 md:grid-cols-[1fr_0.9fr]">
+          <div>
+            <h2 className="font-display text-[clamp(1.9rem,3.6vw,2.9rem)] leading-[1.1] tracking-tight text-balance">
+              See what your practice could <em className="text-mint-deep">grow</em> into.
+            </h2>
+            <p className="mt-4 mb-7 text-[19px] leading-relaxed text-muted">
+              Tell us where your team is stretched thin. In 20 minutes, you&apos;ll know what Mint could take off
+              their plate.
+            </p>
+            <ButtonLink href="/contact">Book a 20-minute call</ButtonLink>
+          </div>
+          <Image
+            src="/option-b/plant.webp"
+            alt="A mint plant seen from above"
+            width={1200}
+            height={1095}
+            sizes="(min-width: 768px) 420px, 340px"
+            className="mx-auto h-auto w-full max-w-[340px] drop-shadow-[0_14px_18px_rgba(15,42,31,0.22)] md:max-w-[420px]"
+          />
         </div>
       </Container>
     </section>

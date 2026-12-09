@@ -6,55 +6,71 @@ import { site } from "./site";
 // AI assistants can quote it without the surrounding page.
 export const faqs = [
   {
-    q: "What is a practice optimization partner?",
-    a: "A practice optimization partner evaluates how a medical practice runs, identifies where its operations, revenue and marketing can improve, and then carries out the improvements alongside the practice team. Mint does this in three steps: a discovery evaluation, a written playbook and hands-on execution.",
-  },
-  {
     q: "What does Mint do?",
-    a: "Mint is a practice optimization partner for independent medical practices. We work across three pillars: operations (phones, scheduling, visit prep, collections, documentation and patient follow-up), revenue opportunities (finding patients eligible for services you already offer) and marketing (patient remarketing, newsletters, Google reviews and local presence).",
+    a: "Mint sets up and runs AI agents for medical practices. Each agent, which we call a Desk, takes on a kind of work that a practice has more of than people: answering calls and messages, processing referrals, getting surgery cases ready, and bringing patients back. We also shape your practice's voice so every message connects with your patients, backed by more than 30 years inside medical practices.",
   },
   {
-    q: "How much does Mint's discovery cost?",
-    a: `Discovery is a flat ${site.discoveryFee}. If you sign on with Mint afterward, the fee rolls into your first month.`,
+    q: "What is a Desk?",
+    a: "A Desk is an AI agent that Mint sets up and runs for one kind of work in your practice. The four we are building are Patient Desk (calls, texts, emails and scheduling), Referral Desk (incoming referrals), Surgery Desk (what each surgical case needs) and Reconnect (outreach to patients who have a reason to return). If something else is falling through the cracks, we can build a Desk around it.",
   },
   {
-    q: "What do I get from discovery?",
-    a: "You get two maps: a current state map showing how your practice runs today, and an optimization opportunities map showing the same workflows with the improvements marked. Seeing the before and after side by side gets your whole team on the same page before any workflow changes.",
+    q: "Are the Desks available now?",
+    a: "Not yet. Patient Desk, Referral Desk, Surgery Desk and Reconnect are all coming soon. We walk practices through how each would work, including a sample surgery case for Surgery Desk and a free patient list snapshot for Reconnect.",
   },
   {
-    q: "What happens before discovery?",
-    a: "Before discovery you fill out a short questionnaire for your specialty. It takes about ten minutes and lets us arrive knowing the basics, so our time together goes to your practice.",
+    q: "Do we have to set up the AI ourselves?",
+    a: "No. Most practices do not have the time or the tech know-how to set up an AI agent, so we set one up and run it around your providers, facilities and rules. You do not need to learn a new tool.",
   },
   {
-    q: "What happens after discovery?",
-    a: "After discovery, the opportunities become a prioritized playbook and Mint executes on it with you. The maps are yours either way.",
+    q: "Who stays in charge?",
+    a: "Your practice does. Your staff steps in whenever a patient needs a person. In Surgery Desk, your scheduler approves facility postings, device rep requests, reschedules and cancellations before they go out, and your clinicians make clinical decisions. In Reconnect, you approve the messages before they are sent.",
+  },
+  {
+    q: "Does this replace my staff?",
+    a: "No. Each of these jobs needs a few hours a day, rarely enough to justify a full-time hire, and the work often sits between everyone's roles. A Desk takes on that work so your team can spend its time on the patients in front of them. Staffing decisions stay with you.",
+  },
+  {
+    q: "What is Spend Check?",
+    a: "Spend Check is a free review for the first 7 practices to sign on for any Mint service. We go through what you pay your vendors, flag where services overlap, and show you where Mint could take it on for less.",
+  },
+  {
+    q: "What is Playbook?",
+    a: "Playbook is an add-on for practices that want help beyond a single service. We look at how your practice runs, map out a plan and do the work with you. We also look for equipment and services that could add new revenue.",
+  },
+  {
+    q: "What does Mint cost?",
+    a: "Pricing depends on the service. Reconnect is a low monthly membership plus a charge for each message sent. Surgery Desk is a monthly fee plus a charge for each case it handles. For the others, book a 20-minute call and we will walk you through it.",
+  },
+  {
+    q: "Where does Reconnect get its patient list, and who sees it?",
+    a: "Reconnect builds its list from your EHR, based on the campaign you want to run. Your patient list stays private: it never goes to social media or advertising platforms, and every message goes from your practice to your own patients.",
   },
   {
     q: "Is Mint a management services organization (MSO)?",
     a: "No. Mint is not an MSO and does not take ownership or a stake in your practice. Your team, your patients and your decisions stay with you.",
   },
   {
-    q: "How is Mint different from a practice consultant?",
-    a: "A traditional consultant assesses the practice, delivers recommendations and leaves. Mint builds the plan with your team and then stays to carry it out.",
+    q: "How is Mint different from AI software I could buy myself?",
+    a: "Software gives you a tool, and your staff has to learn it, set it up and keep it running. Mint sets up the agent around your practice's rules and voice and runs it for you, with a person at Mint managing it.",
   },
   {
-    q: "How is Mint different from a medical marketing agency?",
-    a: "A marketing agency brings in new patients. Mint also works on what happens once they call: whether the phone is answered, the visit is prepared and the copay is collected. Marketing is one of our three pillars, alongside operations and revenue opportunities.",
+    q: "How is Mint different from a practice consultant or a marketing agency?",
+    a: "A consultant delivers recommendations and leaves, and an agency brings in new patients. Mint runs the day-to-day work itself, from answering the call to chasing a missing clearance, alongside your team.",
   },
   {
     q: "Where does Mint work?",
-    a: `Mint works with independent medical practices in the Phoenix area of ${site.region}: ${listNames(cityNames)}. We are starting there so we can be on site with the practices we serve.`,
+    a: `Mint works with independent medical practices in the Phoenix area of ${site.region}: ${listNames(cityNames)}.`,
   },
   {
     q: "Does Mint work with solo practices or groups?",
-    a: "Both. For a solo practice, Mint takes work off a doctor who is also the owner and the manager. For a group, Mint gets every provider and location running the same way, with a plan the partners have all seen.",
+    a: "Both. For a solo practice, Mint takes work off a doctor who is also the owner and the manager. For a group, Mint helps every provider and location run the same way.",
   },
   {
     q: "Which specialties does Mint work with?",
-    a: `Mint works with ${listNames(practiceTypes.filter((t) => t.kind === "specialty").map((t) => t.short.toLowerCase()))} practices, solo and group, insurance-based and cash-pay. Each has its own page. Most of what makes a practice run well is common across specialties, but what goes wrong first is not, so Discovery starts from how your kind of practice actually runs.`,
+    a: `Mint works with ${listNames(practiceTypes.filter((t) => t.kind === "specialty").map((t) => t.short.toLowerCase()))} practices, solo and group, insurance-based and cash-pay. Each has its own page. Most of what makes a practice run well is common across specialties, but what goes wrong first is not, so we start from how your kind of practice actually runs.`,
   },
   {
-    q: "How does Mint help a practice get more Google reviews?",
-    a: "Mint sets up a simple routine to ask every patient for a review after a visit, by text or in person, with a direct link to your Google review page and the same wording for everyone. Google and the FTC both discourage asking only the patients likely to be happy, setting staff review quotas, or offering rewards for reviews, so we do none of those. We also help you reply to reviews without confirming anything about a patient.",
+    q: "How do I get started?",
+    a: "Book a 20-minute call. Tell us where your team is stretched thin, and you will know what Mint could take off their plate.",
   },
 ];

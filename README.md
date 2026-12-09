@@ -7,9 +7,9 @@ Docs: [business plan](docs/PLAN.md), [competitive landscape](docs/COMPETITORS.md
 
 | Route | Purpose |
 | --- | --- |
-| `/` | Pitch, three pillars, how it works |
-| `/services` | Operations, Revenue Opportunities, Marketing, Patient Messaging |
-| `/discovery` | The discovery offer and fee |
+| `/` | Pitch, the four Desks, Spend Check, Playbook, team |
+| `/services` | The Desks, Spend Check and Playbook in full |
+| `/surgery-desk`, `/reconnect` | A page per service (`lib/desks.ts`) |
 | `/podiatry` | Podiatry landing page |
 | `/arizona`, `/arizona/<city>` | Service area hub and a page per city (`lib/cities.ts`) |
 | `/for-your-team` | For practice managers and staff |
@@ -28,7 +28,7 @@ npm run dev
 
 ## Where to edit
 
-- Site copy: `lib/site.ts`, `lib/services.ts`, `lib/faqs.ts` and the files under `app/`.
+- Site copy: `lib/site.ts`, `lib/desks.ts`, `lib/faqs.ts` and the files under `app/`. `/discovery` redirects to `/services`.
 - Questionnaire: `lib/questionnaire/core.ts` holds the questions shared by every specialty,
   `podiatry.ts` the podiatry additions. To add a specialty, create its sections file and
   register it in `lib/questionnaire/index.ts`; the page appears at `/questionnaire/<slug>`.

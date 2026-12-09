@@ -5,7 +5,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { LeafBullet } from "@/components/mint";
 import { SymptomCards } from "@/components/SymptomCards";
 import { ButtonLink, CallToAction, Container, PageHero } from "@/components/ui";
-import { getPracticeType, pillarLabels, type Block, type PracticeType } from "@/lib/practice-types";
+import { getPracticeType, type Block, type PracticeType } from "@/lib/practice-types";
 import { site } from "@/lib/site";
 
 export function practiceMetadata(t: PracticeType): Metadata {
@@ -96,12 +96,7 @@ function BlockSection({ block, white, reviewed }: { block: Block; white: boolean
             <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {block.items.map((c) => (
                 <div key={c.title} className="lift rounded-3xl border border-line bg-white p-6">
-                  <div className="flex items-center justify-between gap-3">
-                    <IconBadge name={c.icon} />
-                    <span className="text-xs font-semibold tracking-[0.12em] text-mint-deep uppercase">
-                      {pillarLabels[c.pillar]}
-                    </span>
-                  </div>
+                  <IconBadge name={c.icon} />
                   <h3 className="mt-4 font-display text-xl">{c.title}</h3>
                   <p className="mt-2 leading-relaxed text-muted">{c.body}</p>
                 </div>
@@ -172,10 +167,11 @@ export function PracticePage({ type: t }: { type: PracticeType }) {
         <Container className="py-16 sm:py-20">
           <div data-dark className="flex flex-col gap-5 rounded-3xl bg-forest p-7 text-white sm:flex-row sm:items-center sm:justify-between sm:p-10">
             <p className="max-w-2xl text-lg leading-relaxed sm:text-xl">
-              It starts with discovery: a flat <strong>{site.discoveryFee}</strong> evaluation of how your practice runs
-              today, and where it could run better. Sign on and the fee rolls into your first month.
+              The ideas above are what a Playbook looks at: how your practice runs, a plan, and hands to carry it out.
+              We also set up and run AI agents for practices like yours, in your practice&apos;s voice, with your staff
+              in charge. Tell us what is falling through the cracks and we will build a Desk for it.
             </p>
-            <ButtonLink href="/discovery">About discovery</ButtonLink>
+            <ButtonLink href="/services">What we run</ButtonLink>
           </div>
         </Container>
       </section>

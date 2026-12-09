@@ -6,7 +6,7 @@ import { cities, cityNames, listNames } from "@/lib/cities";
 
 export const metadata: Metadata = {
   title: "Medical Practice Optimization in the Phoenix Area",
-  description: `Mint works on site with independent medical practices in ${listNames(cityNames)}, Arizona.`,
+  description: `Mint works with independent medical practices in ${listNames(cityNames)}, Arizona.`,
   alternates: { canonical: "/arizona" },
 };
 
@@ -54,9 +54,9 @@ export default function Arizona() {
           cities we are starting with, not a boundary.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
-          <ButtonLink href="/services">What we do</ButtonLink>
-          <ButtonLink href="/discovery" variant="outline">
-            How discovery works
+          <ButtonLink href="/services">What we run</ButtonLink>
+          <ButtonLink href="/contact" variant="outline">
+            Book a 20-minute call
           </ButtonLink>
         </div>
       </Container>

@@ -14,7 +14,6 @@ const routes = [
   "/arizona",
   ...cities.map((c) => `/arizona/${c.slug}`),
   "/for-your-team",
-  "/discovery",
   "/compare",
   "/faq",
   "/contact",

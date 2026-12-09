@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
+import { Playbook, SpendCheck } from "@/components/Offers";
 import { ComingSoon } from "@/components/ServicePage";
-import { ButtonLink, Container } from "@/components/ui";
+import { ButtonLink, CallToAction, Container } from "@/components/ui";
 import { desks, team } from "@/lib/desks";
 import { site } from "@/lib/site";
 
@@ -154,46 +155,9 @@ export default function Home() {
         </Container>
       </section>
 
-      <section id="spend-check" className="scroll-mt-20 bg-white">
-        <Container>
-          <div className="mb-[clamp(3.5rem,7vw,6rem)] grid items-center gap-x-10 gap-y-3 rounded-[20px] bg-lime p-[clamp(1.5rem,4vw,2.5rem)] text-forest md:grid-cols-[0.8fr_1.2fr]">
-            <div>
-              <p className="m-0 text-[13px] font-semibold">Founding practice offer</p>
-              <h3 className="my-1 font-display text-[1.9rem] leading-tight">Spend Check</h3>
-              <p className="m-0 font-display italic">See what you&apos;re paying for twice.</p>
-            </div>
-            <p className="m-0 text-ink">
-              The first 7 practices to sign on for any Mint service get a free Spend Check. We go through what you pay
-              your vendors, flag where services overlap, and show you where Mint could take it on for less.
-              <br />
-              <Link href="/contact" className="mt-3.5 inline-block font-semibold text-forest hover:underline">
-                Claim a founding spot &rarr;
-              </Link>
-            </p>
-          </div>
-        </Container>
-      </section>
+      <SpendCheck />
 
-      <section className="bg-paper py-[clamp(3.5rem,7vw,6.5rem)]">
-        <Container>
-          <div className="grid items-start gap-x-10 gap-y-5 md:grid-cols-[0.8fr_1.2fr]">
-            <div>
-              <p className={`m-0 ${label}`}>Add-on</p>
-              <h2 className={h2}>Playbook</h2>
-              <p className={`${tagline} mt-2`}>A clear plan, and hands to carry it out.</p>
-            </div>
-            <div>
-              <p className="max-w-[640px] text-[19px] leading-relaxed text-muted">
-                When you want help beyond a single service, we look at how your practice runs, map out a plan and do
-                the work with you. We also look for equipment and services that could add new revenue.
-              </p>
-              <Link href="/contact" className={`mt-4 inline-block ${textLink}`}>
-                Ask about Playbook &rarr;
-              </Link>
-            </div>
-          </div>
-        </Container>
-      </section>
+      <Playbook />
 
       <section id="team" className="scroll-mt-20 bg-white py-[clamp(3.5rem,7vw,6.5rem)]">
         <Container>
@@ -226,30 +190,7 @@ export default function Home() {
         </Container>
       </section>
 
-      <section className="bg-white pb-6 pt-[clamp(3.5rem,7vw,6rem)]">
-        <Container>
-          <div className="grid items-center gap-10 pt-10 md:grid-cols-[1fr_0.9fr]">
-            <div>
-              <h2 className={h2}>
-                See what your practice could <em className="text-mint-deep">grow</em> into.
-              </h2>
-              <p className="mt-4 mb-7 text-[19px] leading-relaxed text-muted">
-                Tell us where your team is stretched thin. In 20 minutes, you&apos;ll know what Mint could take off
-                their plate.
-              </p>
-              <ButtonLink href="/contact">Book a 20-minute call</ButtonLink>
-            </div>
-            <Image
-              src="/option-b/plant.webp"
-              alt="A mint plant seen from above"
-              width={1200}
-              height={1095}
-              sizes="(min-width: 768px) 420px, 340px"
-              className="mx-auto h-auto w-full max-w-[340px] drop-shadow-[0_14px_18px_rgba(15,42,31,0.22)] md:max-w-[420px]"
-            />
-          </div>
-        </Container>
-      </section>
+      <CallToAction />
     </>
   );
 }

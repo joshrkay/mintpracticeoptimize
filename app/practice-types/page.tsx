@@ -64,10 +64,10 @@ export default function PracticeTypes() {
       <section>
         <Container className="flex flex-col gap-5 py-14 sm:flex-row sm:items-center sm:justify-between">
           <p className="max-w-2xl text-lg leading-relaxed text-muted">
-            Does your practice not fit neatly into one of these? Most do not. Discovery looks at your practice as it
+            Does your practice not fit neatly into one of these? Most do not. We start from how your practice
             actually runs, whatever the label.
           </p>
-          <ButtonLink href="/contact">Start a conversation</ButtonLink>
+          <ButtonLink href="/contact">Book a 20-minute call</ButtonLink>
         </Container>
       </section>
       <CallToAction />
