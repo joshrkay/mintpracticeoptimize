@@ -2,12 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ValleyMap } from "@/components/graphics";
-import { GrowingMint } from "@/components/mint";
 import { IconBadge } from "@/components/icons";
 import { JsonLd } from "@/components/JsonLd";
 import { ButtonLink, CallToAction, Container, PageHero } from "@/components/ui";
 import { cities, getCity, listNames } from "@/lib/cities";
-import { pillars } from "@/lib/services";
+import { desks } from "@/lib/desks";
 import { site } from "@/lib/site";
 
 // Unknown slugs are a real 404, not a page rendered on demand.
@@ -120,46 +119,45 @@ export default async function CityPage({ params }: PageProps<"/arizona/[city]">)
             ))}
           </dl>
           <p className="mt-8 max-w-2xl text-lg text-muted">
-            These are starting points. Discovery shows what your own practice needs.
+            These are starting points. A 20-minute call shows what your own practice needs.
           </p>
         </Container>
       </section>
       <section>
         <Container className="py-16 sm:py-20">
-          <h2 className="font-display text-4xl leading-tight tracking-tight text-balance sm:text-5xl">What Mint does</h2>
+          <h2 className="font-display text-4xl leading-tight tracking-tight text-balance sm:text-5xl">What Mint runs</h2>
           <p className="mt-3 max-w-2xl text-lg leading-relaxed text-muted">
-            Mint is a practice optimization partner for independent practices in {city.name}, solo
-            and group. We evaluate how your practice runs, deliver a playbook, then execute on it
-            with you, in person.
+            Mint sets up and runs AI agents for independent practices in {city.name}, solo and group, in your
+            practice&apos;s voice. Your staff steps in when a patient needs a person.
           </p>
-          <div className="mt-8 grid gap-5 md:grid-cols-3">
-            {pillars.map((p) => (
+          <div className="mt-8 grid gap-5 md:grid-cols-2">
+            {desks.map((desk) => (
               <Link
-                key={p.id}
-                href={`/services#${p.id}`}
-                className="lift relative overflow-hidden rounded-3xl border border-line bg-white p-7 hover:border-mint-deep"
+                key={desk.name}
+                href={desk.slug ? `/${desk.slug}` : "/services"}
+                className="lift rounded-3xl border border-line bg-white p-7 hover:border-mint-deep"
               >
-                <GrowingMint className="grow-on-reveal absolute -top-1 -right-2 w-20" />
-                <h3 className="max-w-[11rem] font-display text-2xl">{p.name}</h3>
-                <p className="mt-3 leading-relaxed text-muted">{p.summary}</p>
+                <h3 className="font-display text-2xl">{desk.name}</h3>
+                <p className="mt-1 font-display text-mint-deep italic">{desk.tagline}</p>
+                <p className="mt-3 leading-relaxed text-muted">{desk.summary}</p>
               </Link>
             ))}
           </div>
           <div data-dark className="mt-10 flex flex-col gap-4 rounded-3xl bg-forest p-7 text-white sm:flex-row sm:items-center sm:justify-between">
             <p className="max-w-2xl text-lg">
-              It starts with discovery: a flat <strong>{site.discoveryFee}</strong> evaluation of
-              your {city.name} practice. Sign on and the fee rolls into your first month.
+              Tell us where your {city.name} team is stretched thin. In 20 minutes, you&apos;ll know what Mint could
+              take off their plate.
             </p>
-            <ButtonLink href="/discovery">About discovery</ButtonLink>
+            <ButtonLink href="/contact">Book a 20-minute call</ButtonLink>
           </div>
         </Container>
       </section>
       <section className="border-t border-line bg-white">
         <Container className="grid gap-10 py-16 sm:py-20 md:grid-cols-2 md:gap-16">
           <div>
-            <h2 className="font-display text-4xl leading-tight tracking-tight text-balance sm:text-5xl">On site across {where}</h2>
+            <h2 className="font-display text-4xl leading-tight tracking-tight text-balance sm:text-5xl">Across {where}</h2>
             <p className="mt-4 text-lg leading-relaxed text-muted">
-              We work in your office with your team. Alongside {city.name}, we serve practices in{" "}
+              Alongside {city.name}, we work with practices in{" "}
               {listNames(nearby.map((c) => c.name))}.
             </p>
             <ul className="mt-5 flex flex-wrap gap-2">

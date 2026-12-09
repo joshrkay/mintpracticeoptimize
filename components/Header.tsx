@@ -14,7 +14,7 @@ export function Header() {
           <span className="ml-1 hidden border-l border-line pl-3 text-[11px] leading-tight font-semibold tracking-[0.16em] text-muted uppercase md:inline">
             Practice Optimization
             <br />
-            Partners
+            AI agents. Personally managed.
           </span>
         </Link>
         <div className="flex items-center gap-2">

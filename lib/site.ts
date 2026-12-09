@@ -4,18 +4,19 @@ export const site = {
   url: "https://www.practiceoptimize.com",
   // Placeholder inbox until the domain and mailboxes are set up.
   email: "hello@practiceoptimize.com",
-  discoveryFee: "$1,500",
   // Shown under the page title in search results; keep it under 160 characters.
   description:
-    "Mint is a practice optimization partner for independent medical practices in Arizona. We map your practice, write the playbook and do the work with you.",
+    "Mint sets up and runs AI agents for medical practices: calls, referrals, surgery cases and patient outreach. AI agents, personally managed.",
   region: "Arizona",
   tagline:
-    "Mint is a practice optimization partner for independent medical practices in Arizona, solo and group. We evaluate your operations, revenue opportunities and marketing, deliver a playbook, then execute on it with you.",
+    "Mint sets up and runs AI agents for medical practices, personally managed. Patient Desk, Referral Desk, Surgery Desk and Reconnect take on the work a practice has more of than people, in the practice's own voice, backed by more than 30 years inside medical practices.",
 };
 
 export const footerNav = [
-  { href: "/services", label: "Services" },
-  { href: "/discovery", label: "Discovery" },
+  { href: "/#services", label: "Services" },
+  { href: "/surgery-desk", label: "Surgery Desk" },
+  { href: "/reconnect", label: "Reconnect" },
+  { href: "/#team", label: "About" },
   { href: "/practice-types", label: "Practice types" },
   { href: "/arizona", label: "Arizona" },
   { href: "/for-your-team", label: "For your team" },
@@ -25,7 +26,7 @@ export const footerNav = [
 ];
 
 export const nav = [
-  { href: "/services", label: "Services" },
+  { href: "/#services", label: "Services" },
   { href: "/practice-types", label: "Practices" },
-  { href: "/discovery", label: "Discovery" },
+  { href: "/#team", label: "About" },
 ];

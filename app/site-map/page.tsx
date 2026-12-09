@@ -7,7 +7,7 @@ import { practiceTypes } from "@/lib/practice-types";
 export const metadata: Metadata = {
   title: "Sitemap",
   description:
-    "Every page on the Mint website: services, discovery, the practice types we work with, the Phoenix-area cities we serve, and how to reach us.",
+    "Every page on the Mint website: services, the practice types we work with, the Phoenix-area cities we serve, and how to reach us.",
   alternates: { canonical: "/site-map" },
 };
 
@@ -17,7 +17,8 @@ const groups: { title: string; links: [label: string, href: string][] }[] = [
     links: [
       ["Home", "/"],
       ["Services", "/services"],
-      ["Discovery", "/discovery"],
+      ["Surgery Desk", "/surgery-desk"],
+      ["Reconnect", "/reconnect"],
       ["Contact", "/contact"],
     ],
   },

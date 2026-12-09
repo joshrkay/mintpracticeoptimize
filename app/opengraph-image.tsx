@@ -23,7 +23,7 @@ export default function OpenGraphImage() {
         <div style={{ fontSize: 150, fontWeight: 700, color: "#5fd0a5" }}>{site.brand}</div>
         <div style={{ fontSize: 52, marginTop: 8 }}>{site.descriptor}</div>
         <div style={{ fontSize: 30, marginTop: 36, color: "#b9d6c9" }}>
-          Operations · Revenue Opportunities · Marketing
+          AI agents. Personally managed.
         </div>
       </div>
     ),

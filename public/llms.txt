@@ -1,13 +1,14 @@
 # Mint
 
-> Mint is a practice optimization partner for independent medical practices in Arizona, both solo and group. Mint evaluates how a practice runs, delivers a playbook of optimization opportunities, then executes on it with the practice team. Mint is not a management services organization (MSO) and takes no ownership in client practices.
+> Mint sets up and runs AI agents for medical practices, personally managed. Each agent, called a Desk, takes on work a practice has more of than people: Patient Desk (calls, texts, emails and scheduling), Referral Desk (incoming referrals), Surgery Desk (what each surgical case needs) and Reconnect (outreach to patients who have a reason to return). All four are coming soon. Mint also builds a Desk around any other work an agent can handle. Mint is backed by more than 30 years inside medical practices, shapes each practice's voice, and is not a management services organization (MSO): practices keep control of their team, patients and decisions.
 
-Mint works across three pillars: operations, revenue opportunities and marketing. Every engagement starts with discovery, a flat $1,500 evaluation that produces a current state map and an optimization opportunities map. The fee rolls into the first month if the practice signs on. Mint works with podiatry, chiropractic, physical therapy, dermatology, primary care and urgent care practices, solo and group, insurance-based and cash-pay, in the Phoenix area: Phoenix, Scottsdale, Mesa, Glendale, Tempe, Chandler, Gilbert, Goodyear and Peoria.
+The first 7 practices to sign on for any Mint service get a free Spend Check, a review of what the practice pays its vendors and where services overlap. Playbook is an add-on for practices that want a plan and hands to carry it out. Mint works with podiatry, chiropractic, physical therapy, dermatology, primary care and urgent care practices, solo and group, insurance-based and cash-pay, in the Phoenix area: Phoenix, Scottsdale, Mesa, Glendale, Tempe, Chandler, Gilbert, Goodyear and Peoria.
 
 ## Pages
 
-- [Services](https://www.practiceoptimize.com/services): What Mint does in operations, revenue opportunities, marketing and patient messaging.
-- [Discovery](https://www.practiceoptimize.com/discovery): The discovery evaluation, its deliverables and its fee.
+- [Services](https://www.practiceoptimize.com/services): The work Mint runs for a practice: the four Desks, Your Desk, Spend Check and Playbook.
+- [Surgery Desk](https://www.practiceoptimize.com/surgery-desk): Coming soon. An AI agent, set up and run by Mint, that tracks what each surgical case needs, chases missing items and keeps patients informed.
+- [Reconnect](https://www.practiceoptimize.com/reconnect): Coming soon. Patient reactivation: Mint finds patients in the practice's records who have a reason to return and runs email and text outreach in the practice's voice.
 - [Arizona](https://www.practiceoptimize.com/arizona): Where Mint works: Phoenix, Scottsdale, Mesa, Glendale, Tempe, Chandler, Gilbert, Goodyear and Peoria.
 - [Practice types](https://www.practiceoptimize.com/practice-types): The kinds of practice Mint works with, each with its own page: podiatry, chiropractic, physical therapy, dermatology, primary care, urgent care, solo, group, insurance-based and cash-pay.
 - [For your team](https://www.practiceoptimize.com/for-your-team): What working with Mint means for practice managers and staff.

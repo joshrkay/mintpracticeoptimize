@@ -6,7 +6,7 @@ import { cities, cityNames, listNames } from "@/lib/cities";
 
 export const metadata: Metadata = {
   title: "Medical Practice Optimization in the Phoenix Area",
-  description: `Mint works on site with independent medical practices in ${listNames(cityNames)}, Arizona.`,
+  description: `Mint works with independent medical practices in ${listNames(cityNames)}, Arizona.`,
   alternates: { canonical: "/arizona" },
 };
 
@@ -18,7 +18,7 @@ export default function Arizona() {
       <PageHero
         eyebrow="Arizona"
         title="Practice optimization across the Phoenix area."
-        lede={`Mint works with independent medical practices, solo and group, in ${listNames(cityNames)}. We are starting in the Valley so we can be in your office, not on a video call.`}
+        lede={`Mint works with independent medical practices, solo and group, in ${listNames(cityNames)}. We are starting in the Valley.`}
       />
       <Container className="py-16 sm:py-20">
         <h2 className="font-display text-4xl leading-tight tracking-tight text-balance sm:text-5xl">
@@ -54,9 +54,9 @@ export default function Arizona() {
           cities we are starting with, not a boundary.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
-          <ButtonLink href="/services">What we do</ButtonLink>
-          <ButtonLink href="/discovery" variant="outline">
-            How discovery works
+          <ButtonLink href="/services">What we run</ButtonLink>
+          <ButtonLink href="/contact" variant="outline">
+            Book a 20-minute call
           </ButtonLink>
         </div>
       </Container>

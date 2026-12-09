@@ -14,7 +14,7 @@ export type City = {
   focus: { title: string; body: string }[];
 };
 
-// The Phoenix-area cities Mint serves in person. The local facts below are sourced
+// The Phoenix-area cities Mint serves. The local facts below are sourced
 // and dated in docs/SEO.md; recheck them yearly.
 export const cities: City[] = [
   {

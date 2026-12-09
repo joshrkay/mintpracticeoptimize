@@ -3,9 +3,9 @@ import { LooseLeaf } from "@/components/mint";
 import { CallToAction, Container, PageHero } from "@/components/ui";
 
 export const metadata: Metadata = {
-  title: "Mint vs. Consultants, Agencies, Software and MSOs",
+  title: "Mint vs. AI Software, Consultants, Agencies and MSOs",
   description:
-    "How a practice optimization partner compares with coaching programs, marketing agencies, practice consultants, patient software and MSOs.",
+    "How Mint, which sets up and runs AI agents for your practice, compares with AI software you set up yourself, coaching programs, marketing agencies, consultants and MSOs.",
   alternates: { canonical: "/compare" },
 };
 
@@ -35,6 +35,12 @@ const options = [
     covers: "The features in the product.",
   },
   {
+    name: "AI tools you set up yourself",
+    gives: "A product that can answer calls, draft messages or track tasks.",
+    work: "Your team, who have to set it up around your rules and keep it running.",
+    covers: "What you have the time and tech know-how to configure.",
+  },
+  {
     name: "Management services organization",
     gives:
       "Back-office management, often with an ownership or long-term management stake.",
@@ -43,10 +49,10 @@ const options = [
   },
   {
     name: "Mint",
-    gives: "A discovery evaluation, a playbook and execution.",
-    work: "Mint, alongside your team.",
+    gives: "AI agents, set up around your practice's rules and voice.",
+    work: "Mint runs them and manages them personally. Your staff steps in when a patient needs a person.",
     covers:
-      "Operations, revenue opportunities and marketing together. Your practice stays yours.",
+      "Calls and messages, referrals, surgery cases and patient outreach, with a Desk built for anything else. Your practice stays yours.",
     mint: true,
   },
 ];
@@ -57,7 +63,7 @@ export default function Compare() {
       <PageHero
         eyebrow="How we compare"
         title="The kinds of help a practice can hire, side by side."
-        lede="Each of these solves a real problem. The difference is how much of the practice they look at, and who is left doing the work."
+        lede="Each of these solves a real problem. The difference is who is left doing the work."
       />
       <Container className="py-16 sm:py-20">
         <ul className="space-y-4 md:hidden">
@@ -142,7 +148,7 @@ export default function Compare() {
             <p className="mt-3 text-lg leading-relaxed text-muted">
               If you only need a new website, hire an agency. If you want to
               learn to run the changes yourself, a coaching program will teach
-              you. If one tool is missing, buy the tool.
+              you. If one tool is missing and your team has time to set it up, buy the tool.
             </p>
           </div>
           <div>
@@ -150,10 +156,9 @@ export default function Compare() {
               When Mint is the better fit
             </h2>
             <p className="mt-3 text-lg leading-relaxed text-muted">
-              Mint fits when the problems are connected: marketing is bringing
-              calls that go to voicemail, visits are full but copays go
-              uncollected, or you know what to fix and nobody has the time to do
-              it.
+              Mint fits when you have more work than people: calls wait, referrals
+              sit and follow-ups slip, and the work is part of everyone&apos;s job
+              so it ends up being no one&apos;s.
             </p>
           </div>
         </div>
