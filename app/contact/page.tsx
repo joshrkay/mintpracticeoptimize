@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Contact",
   alternates: { canonical: "/contact" },
   description:
-    "Tell Mint about your practice and what you would like to improve. We work on site with independent medical practices across the Phoenix area.",
+    "Tell Mint about your practice and what you would like to improve. We work with independent medical practices across the Phoenix area.",
 };
 
 export default function Contact() {

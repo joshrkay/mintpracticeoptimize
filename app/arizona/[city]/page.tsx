@@ -155,9 +155,9 @@ export default async function CityPage({ params }: PageProps<"/arizona/[city]">)
       <section className="border-t border-line bg-white">
         <Container className="grid gap-10 py-16 sm:py-20 md:grid-cols-2 md:gap-16">
           <div>
-            <h2 className="font-display text-4xl leading-tight tracking-tight text-balance sm:text-5xl">On site across {where}</h2>
+            <h2 className="font-display text-4xl leading-tight tracking-tight text-balance sm:text-5xl">Across {where}</h2>
             <p className="mt-4 text-lg leading-relaxed text-muted">
-              We work in your office with your team. Alongside {city.name}, we serve practices in{" "}
+              Alongside {city.name}, we work with practices in{" "}
               {listNames(nearby.map((c) => c.name))}.
             </p>
             <ul className="mt-5 flex flex-wrap gap-2">

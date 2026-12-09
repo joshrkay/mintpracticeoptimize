@@ -18,7 +18,7 @@ export default function Arizona() {
       <PageHero
         eyebrow="Arizona"
         title="Practice optimization across the Phoenix area."
-        lede={`Mint works with independent medical practices, solo and group, in ${listNames(cityNames)}. We are starting in the Valley so we can be in your office, not on a video call.`}
+        lede={`Mint works with independent medical practices, solo and group, in ${listNames(cityNames)}. We are starting in the Valley.`}
       />
       <Container className="py-16 sm:py-20">
         <h2 className="font-display text-4xl leading-tight tracking-tight text-balance sm:text-5xl">
