@@ -7,6 +7,8 @@ import { site } from "@/lib/site";
 const routes = [
   "",
   "/services",
+  "/surgery-desk",
+  "/reconnect",
   "/practice-types",
   ...practiceTypes.map((t) => `/${t.slug}`),
   "/arizona",

@@ -17,6 +17,8 @@ const groups: { title: string; links: [label: string, href: string][] }[] = [
     links: [
       ["Home", "/"],
       ["Services", "/services"],
+      ["Surgery Desk", "/surgery-desk"],
+      ["Reconnect", "/reconnect"],
       ["Discovery", "/discovery"],
       ["Contact", "/contact"],
     ],

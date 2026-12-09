@@ -14,8 +14,10 @@ export const site = {
 };
 
 export const footerNav = [
-  { href: "/services", label: "Services" },
-  { href: "/discovery", label: "Discovery" },
+  { href: "/#services", label: "Services" },
+  { href: "/surgery-desk", label: "Surgery Desk" },
+  { href: "/reconnect", label: "Reconnect" },
+  { href: "/#team", label: "About" },
   { href: "/practice-types", label: "Practice types" },
   { href: "/arizona", label: "Arizona" },
   { href: "/for-your-team", label: "For your team" },
@@ -25,7 +27,7 @@ export const footerNav = [
 ];
 
 export const nav = [
-  { href: "/services", label: "Services" },
+  { href: "/#services", label: "Services" },
   { href: "/practice-types", label: "Practices" },
-  { href: "/discovery", label: "Discovery" },
+  { href: "/#team", label: "About" },
 ];
