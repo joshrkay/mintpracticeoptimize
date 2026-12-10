@@ -42,15 +42,13 @@ export const desks: Desk[] = [
 ];
 
 export type ServicePageContent = {
-  slug: "surgery-desk" | "reconnect" | "spend-check";
+  slug: "surgery-desk" | "reconnect";
   name: string;
   tagline: string;
   title: string;
   /** Meta description, under 160 characters. */
   description: string;
   leaf: string;
-  /** Replaces the "Coming soon" badge beside the name. */
-  badge?: string;
   opener: string;
   intro: string;
   /** Shown beside the opening copy on pages that lead with a booking button. */
@@ -59,16 +57,11 @@ export type ServicePageContent = {
   steps: { title: string; body: string }[];
   afterSteps?: string;
   callout: { title: string; body: string; lead?: string };
-  /** Put the callout after the list sections instead of before them. */
-  calloutLast?: boolean;
   closingNote?: string;
-  campaigns?: { title: string; items: { title: string; body: string }[]; note?: string };
-  /** A short run of pills, such as the kinds of vendor a review covers. */
-  chips?: { title: string; items: string[] };
+  campaigns?: { title: string; items: { title: string; body: string }[] };
   addons?: { label: string; title: string; body: string }[];
   pricing?: { title: string; body: string; cta: string };
-  /** `label` turns the closing call to action into a lime offer panel. */
-  cta: { title: string; body: string; button: string; small?: string; label?: string };
+  cta: { title: string; body: string; button: string; small?: string };
 };
 
 export const servicePages: ServicePageContent[] = [
@@ -187,73 +180,6 @@ export const servicePages: ServicePageContent[] = [
       title: "Which patients would you like to reconnect with?",
       body: "Start with a free patient list snapshot. We'll show you how many patients fall into each campaign before you commit to anything.",
       button: "Request a free snapshot",
-    },
-  },
-  {
-    slug: "spend-check",
-    name: "Spend Check",
-    badge: "Founding practice offer",
-    tagline: "See what you're paying for twice.",
-    title: "Find the bills that do the same job.",
-    description:
-      "Spend Check, Mint's founding practice offer: a review of what your practice pays its vendors, to find overlapping services and show what to keep, drop or do better.",
-    leaf: "/leaves/leaf-1.webp",
-    opener:
-      "An on-hold message service your phone system already includes. A reminder tool alongside your EHR's built-in texting. A software seat for someone who left two years ago.",
-    intro:
-      "Vendors get added one at a time, as your practice grows. Nobody has time to line them all up and see what overlaps. Spend Check does it for you, then shows you what to keep, what to drop and what could work better.",
-    howNote: "No account access needed.",
-    steps: [
-      {
-        title: "Send us what you pay.",
-        body: "Pull 12 months of expenses by vendor from your accounting software, or send your last 3 months of vendor bills. A short form covers anything you pay once a year.",
-      },
-      {
-        title: "Tell us what each vendor does.",
-        body: "We have a short call with whoever manages your vendors. If we need to see what a plan includes, you share a screenshot or walk us through it.",
-      },
-      {
-        title: "See what we found.",
-        body: "We walk you through every finding: where services overlap, what you pay for and don't use and what you could change.",
-      },
-    ],
-    campaigns: {
-      title: "What you get",
-      items: [
-        {
-          title: "A summary of what we found.",
-          body: "Each overlapping or unused service, its current cost and your options, with estimated savings where we can calculate them.",
-        },
-        {
-          title: "Your vendor list.",
-          body: "Every vendor we reviewed, what it does, what it costs and, where available, when it renews.",
-        },
-      ],
-      note: "No overlap? You'll still know where your money goes and when each contract renews.",
-    },
-    chips: {
-      title: "What we review",
-      items: [
-        "Phone service and on-hold messaging",
-        "Answering services",
-        "Appointment reminders and texting",
-        "Reviews and reputation",
-        "Marketing, website and email tools",
-        "EHR add-ons",
-        "IT and software",
-        "Other recurring services",
-      ],
-    },
-    callout: {
-      title: "You decide what changes.",
-      body: "Some fixes you can make yourself, like turning on a feature you already pay for. Where Mint could do the job better, often for less, we'll show you how. Nothing changes until you say so.",
-    },
-    calloutLast: true,
-    cta: {
-      label: "Founding practice offer",
-      title: "What are you paying for twice?",
-      body: "The first 7 practices to sign on for any Mint service get Spend Check free. After that, Spend Check is a flat fee, credited toward any Mint service you start within 60 days.",
-      button: "Ask about a founding spot",
     },
   },
 ];
