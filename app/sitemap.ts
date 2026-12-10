@@ -9,6 +9,7 @@ const routes = [
   "/services",
   "/surgery-desk",
   "/reconnect",
+  "/spend-check",
   "/practice-types",
   ...practiceTypes.map((t) => `/${t.slug}`),
   "/arizona",
