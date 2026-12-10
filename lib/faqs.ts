@@ -31,7 +31,7 @@ export const faqs = [
   },
   {
     q: "What is Spend Check?",
-    a: "Spend Check is a free review for the first 7 practices to sign on for any Mint service. We go through what you pay your vendors, flag where services overlap, and show you where Mint could take it on for less.",
+    a: "Spend Check is a review of what your practice pays its vendors. We flag where services overlap, what you pay for and do not use, and where Mint could do the job better, often for less. It is free for the first 7 practices to sign on for any Mint service. After that it is a flat fee, credited toward any Mint service you start within 60 days. No account access is needed.",
   },
   {
     q: "What is Playbook?",

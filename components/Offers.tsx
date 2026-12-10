@@ -19,10 +19,14 @@ export function SpendCheck() {
           </div>
           <p className="m-0 text-ink">
             The first 7 practices to sign on for any Mint service get a free Spend Check. We go through what you pay
-            your vendors, flag where services overlap, and show you where Mint could take it on for less.
+            your vendors, flag where services overlap and show you where Mint could do the job better,
+            often for less.
             <br />
+            <Link href="/spend-check" className="mt-3.5 mr-6 inline-block font-semibold text-forest hover:underline">
+              Learn more &rarr;
+            </Link>
             <Link href="/contact" className="mt-3.5 inline-block font-semibold text-forest hover:underline">
-              Claim a founding spot &rarr;
+              Ask about a founding spot &rarr;
             </Link>
           </p>
         </div>

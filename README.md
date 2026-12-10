@@ -10,6 +10,7 @@ Docs: [business plan](docs/PLAN.md), [competitive landscape](docs/COMPETITORS.md
 | `/` | Pitch, the four Desks, Spend Check, Playbook, team |
 | `/services` | The Desks, Spend Check and Playbook in full |
 | `/surgery-desk`, `/reconnect` | A page per service (`lib/desks.ts`) |
+| `/spend-check` | The founding-practice vendor review |
 | `/podiatry` | Podiatry landing page |
 | `/arizona`, `/arizona/<city>` | Service area hub and a page per city (`lib/cities.ts`) |
 | `/for-your-team` | For practice managers and staff |
