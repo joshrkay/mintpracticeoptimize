@@ -16,6 +16,7 @@ export const footerNav = [
   { href: "/#services", label: "Services" },
   { href: "/surgery-desk", label: "Surgery Desk" },
   { href: "/reconnect", label: "Reconnect" },
+  { href: "/spend-check", label: "Spend Check" },
   { href: "/#team", label: "About" },
   { href: "/practice-types", label: "Practice types" },
   { href: "/arizona", label: "Arizona" },
